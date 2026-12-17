@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E1116"
+    android:orientation="vertical">
+
+    <com.readout.toolbox.SwipeFrameLayout
+        android:id="@+id/swipeArea"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include
+            android:id="@+id/pageBattery"
+            layout="@layout/page_battery" />
+
+        <include
+            android:id="@+id/pageFps"
+            layout="@layout/page_fps" />
+
+        <include
+            android:id="@+id/pageTools"
+            layout="@layout/page_tools" />
+
+        <include
+            android:id="@+id/pageSettings"
+            layout="@layout/page_settings" />
+    </com.readout.toolbox.SwipeFrameLayout>
+
+    <!-- 底部标签栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="#12161D"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tabBattery"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="电池"
+            android:textColor="#4ADE80"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tabFps"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="帧率"
+            android:textColor="#5B6675"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tabTools"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="工具"
+            android:textColor="#5B6675"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tabSettings"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="设置"
+            android:textColor="#5B6675"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+</LinearLayout>

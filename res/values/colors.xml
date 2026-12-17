@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与插图底色一致，自适应图标没被前景覆盖时用 -->
+    <color name="icon_background">#FCF5EA</color>
+</resources>

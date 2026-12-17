@@ -1,0 +1,19 @@
+# 构建产物
+build/
+*.apk.idsig
+读数工具箱.apk
+
+# 签名材料：绝对不要入库
+*.jks
+*.keystore
+keystore.properties
+正式签名密钥说明.txt
+签名档案.md
+
+# 早期测试包
+archive/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.log
